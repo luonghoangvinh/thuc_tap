@@ -7,8 +7,8 @@ function greet(person: GreetProp) {
     return "Hello " + person.name;
 }
 
-const user: GreetProp[] = [{ name: "Alice", age: 30 }];
-console.log(greet(user[0]));
+const greatPro: GreetProp[] = [{ name: "Alice", age: 30 }];
+console.log(greet(greatPro[0]));
 const array: number[] = [1, 2, 3, 4, 5];
 array.forEach((value) => {
     console.log(`giá trị: ${value}`);
